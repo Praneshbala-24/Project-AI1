@@ -66,7 +66,7 @@ with tab_an:
         st.session_state.update(headline=r["headline"], body=r["body"], source=r["source"],
                                 cutoff=dt.date.fromisoformat(r["pub_date"]), _qp_done=True, _auto=qp.get("auto") == "1")
     st.session_state.setdefault("headline", ""); st.session_state.setdefault("body", "")
-    st.session_state.setdefault("source", "Unknown / not specified"); st.session_state.setdefault("cutoff", dt.date(2026, 6, 1))
+    st.session_state.setdefault("source", "Unknown / not specified"); st.session_state.setdefault("cutoff", dt.date.today())
     c1, c2 = st.columns([3, 1])
     headline = c1.text_input("News headline", key="headline")
     cutoff = c2.date_input("Assessment cutoff date", key="cutoff", help="Evidence published after this date is ignored.")
@@ -87,7 +87,9 @@ with tab_an:
             top[0].markdown(f'<div class="res" style="background:{COL[r["label"]]}"><span>Classification result</span>'
                             f'<h1>{r["label"]}</h1><span>Calibrated confidence {r["confidence"]*100:.1f}%</span></div>', unsafe_allow_html=True)
             top[1].metric("Detected language", lang_name)
-            top[2].metric("Evidence status", "Available" if r["evidence"]["status"] == "evidence available" else "Not available")
+            top[2].metric("Evidence status", "Retrieved" if r["evidence"]["status"] == "evidence available" else "Not available")
+
+            st.warning("Prototype limitation: this model was trained on synthetic demonstration records, not a sufficiently large collection of independently verified real-world news. Its predicted class and confidence are experimental model outputs, not proof that an article is true or false. Retrieved passages may also be unrelated; review their relevance and publication dates below.")
 
             a, b = st.columns(2)
             with a:
@@ -107,6 +109,7 @@ with tab_an:
                 st.caption("Masked attention weights; a masked (unavailable) source receives exactly 0. They are not indicators of factual correctness.")
 
             st.subheader("Evidence consistency")
+            st.caption("A retrieved passage is not automatically supporting evidence. Check each claim, passage, relevance score, verdict, and date before drawing a conclusion.")
             v = r["evidence_vector"]
             cc = st.columns(3)
             for col, k in zip(cc, ["support", "contradiction", "insufficient"]):
