@@ -1,0 +1,176 @@
+[
+  {
+    "article_id": "A-00010",
+    "language": "en",
+    "true_label": "Authentic",
+    "headline": "Power supply cut for 6 hours in Dindigul district on 21 October 2025",
+    "predicted": "Authentic",
+    "confidence": 0.7697218903611077,
+    "calibrated": {
+      "Authentic": 0.7697218903611077,
+      "Misleading": 0.13330955324012336,
+      "Fabricated": 0.096968556398769
+    },
+    "raw": {
+      "Authentic": 0.7560651540439717,
+      "Misleading": 0.1404577025100036,
+      "Fabricated": 0.10347714344602456
+    },
+    "evidence_vector": {
+      "support": 0.4508519172668457,
+      "contradiction": 0.4483119547367096,
+      "insufficient": 0.1008361354470253
+    },
+    "attention": {
+      "encoder (semantic)": 0.00012271477316971868,
+      "evidence": 0.8813579678535461,
+      "source credibility": 0.11851934343576431
+    },
+    "evidence_status": "evidence available"
+  },
+  {
+    "article_id": "A-00011",
+    "language": "en",
+    "true_label": "Misleading",
+    "headline": "Power supply cut for 3 hours in Dindigul district on 21 October 2025",
+    "predicted": "Misleading",
+    "confidence": 0.6252942194625458,
+    "calibrated": {
+      "Authentic": 0.04035390400152523,
+      "Misleading": 0.6252942194625458,
+      "Fabricated": 0.334351876535929
+    },
+    "raw": {
+      "Authentic": 0.04444452509685126,
+      "Misleading": 0.6171762041411385,
+      "Fabricated": 0.33837927076201024
+    },
+    "evidence_vector": {
+      "support": 0.0459165945649147,
+      "contradiction": 0.8523766994476318,
+      "insufficient": 0.10170665383338928
+    },
+    "attention": {
+      "encoder (semantic)": 0.0002167551137972623,
+      "evidence": 0.40385860204696655,
+      "source credibility": 0.5959246158599854
+    },
+    "evidence_status": "evidence available"
+  },
+  {
+    "article_id": "A-00012",
+    "language": "en",
+    "true_label": "Fabricated",
+    "headline": "Dindigul: Government to give free two-wheelers to every family from tomorrow, insider says",
+    "predicted": "Fabricated",
+    "confidence": 0.9846790770572742,
+    "calibrated": {
+      "Authentic": 0.008914009891160493,
+      "Misleading": 0.006406913051565373,
+      "Fabricated": 0.9846790770572742
+    },
+    "raw": {
+      "Authentic": 0.010724619780690465,
+      "Misleading": 0.007810783387892182,
+      "Fabricated": 0.9814645968314174
+    },
+    "evidence_vector": {
+      "support": 0.011515982449054718,
+      "contradiction": 0.461032509803772,
+      "insufficient": 0.5274515151977539
+    },
+    "attention": {
+      "encoder (semantic)": 4.464230369194411e-05,
+      "evidence": 0.8772055506706238,
+      "source credibility": 0.12274978309869766
+    },
+    "evidence_status": "evidence available"
+  },
+  {
+    "article_id": "A-00352",
+    "language": "ta",
+    "true_label": "Authentic",
+    "headline": "ஈரோடு மாவட்டத்தில் 12 புதிய பேருந்து சேவைகள் தொடக்கம்",
+    "predicted": "Authentic",
+    "confidence": 0.7983972365684234,
+    "calibrated": {
+      "Authentic": 0.7983972365684234,
+      "Misleading": 0.14533776394641879,
+      "Fabricated": 0.05626499948515792
+    },
+    "raw": {
+      "Authentic": 0.7854013572186431,
+      "Misleading": 0.15305401211536604,
+      "Fabricated": 0.06154463066599082
+    },
+    "evidence_vector": {
+      "support": 0.6546598672866821,
+      "contradiction": 0.2396746277809143,
+      "insufficient": 0.10566552728414536
+    },
+    "attention": {
+      "encoder (semantic)": 5.1591247029136866e-05,
+      "evidence": 0.9198082685470581,
+      "source credibility": 0.08014009892940521
+    },
+    "evidence_status": "evidence available"
+  },
+  {
+    "article_id": "A-00353",
+    "language": "ta",
+    "true_label": "Misleading",
+    "headline": "ஈரோடு மாவட்டத்தில் 4 புதிய பேருந்து சேவைகள் தொடக்கம்",
+    "predicted": "Misleading",
+    "confidence": 0.8105495627017941,
+    "calibrated": {
+      "Authentic": 0.10250412711469874,
+      "Misleading": 0.8105495627017941,
+      "Fabricated": 0.0869463101835071
+    },
+    "raw": {
+      "Authentic": 0.10948609502684196,
+      "Misleading": 0.7970318224650432,
+      "Fabricated": 0.09348208250811478
+    },
+    "evidence_vector": {
+      "support": 0.06823426485061646,
+      "contradiction": 0.8257592916488647,
+      "insufficient": 0.10600653290748596
+    },
+    "attention": {
+      "encoder (semantic)": 0.0003533377021085471,
+      "evidence": 0.6841756701469421,
+      "source credibility": 0.3154710531234741
+    },
+    "evidence_status": "evidence available"
+  },
+  {
+    "article_id": "A-00354",
+    "language": "ta",
+    "true_label": "Fabricated",
+    "headline": "தூத்துக்குடி மாவட்டத்தில் 12 புதிய பேருந்து சேவைகள் தொடக்கம்",
+    "predicted": "Authentic",
+    "confidence": 0.5302362899862462,
+    "calibrated": {
+      "Authentic": 0.5302362899862462,
+      "Misleading": 0.27217143652052017,
+      "Fabricated": 0.1975922734932337
+    },
+    "raw": {
+      "Authentic": 0.5222377028812293,
+      "Misleading": 0.27531279537185943,
+      "Fabricated": 0.2024495017469113
+    },
+    "evidence_vector": {
+      "support": 0.5762529969215393,
+      "contradiction": 0.31654593348503113,
+      "insufficient": 0.10720103979110718
+    },
+    "attention": {
+      "encoder (semantic)": 7.516729237977415e-05,
+      "evidence": 0.7791246771812439,
+      "source credibility": 0.22080014646053314
+    },
+    "evidence_status": "evidence available"
+  }
+]

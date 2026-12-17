@@ -1,0 +1,10 @@
+source,tier,reliability,independence,verified_history,audit_recency
+Kaveri Chronicle (demo),high,0.88,0.8,0.92,0.9
+Pothigai Times (demo),high,0.82,0.75,0.88,0.85
+Nilgiri Dispatch (demo),high,0.78,0.7,0.85,0.8
+Coastline Gazette (demo),mid,0.6,0.55,0.62,0.55
+Local Digest (demo),mid,0.52,0.5,0.55,0.5
+Viral Forward Hub (demo),low,0.25,0.2,0.22,0.2
+QuickBuzz Feed (demo),low,0.3,0.25,0.28,0.3
+TN Whisper Blog (demo),low,0.2,0.15,0.18,0.15
+Unverified Forward (demo),low,0.1,0.1,0.1,0.1

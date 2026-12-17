@@ -1,0 +1,7 @@
+synthetic_type,mean,count
+entity_substitution,0.38095238095238093,21
+headline_body_mismatch,0.0,13
+invented_claim,1.0,9
+none,0.8333333333333334,30
+numeric_alteration,1.0,8
+temporal_modification,0.8888888888888888,9

@@ -1,0 +1,24 @@
+train=418 val=88 test=90 vocab=107
+    [text_only seed=42] epoch 01 train_loss=1.1207 val_loss=1.1116 val_acc=0.341
+    [text_only seed=42] epoch 11 train_loss=0.7922 val_loss=1.1308 val_acc=0.511
+    [text_only seed=7] epoch 01 train_loss=1.1353 val_loss=1.1206 val_acc=0.318
+    [text_only seed=7] epoch 11 train_loss=0.8505 val_loss=1.0667 val_acc=0.455
+    [text_only seed=21] epoch 01 train_loss=1.1262 val_loss=1.0917 val_acc=0.341
+    [text_only seed=21] epoch 11 train_loss=0.9553 val_loss=1.2211 val_acc=0.432
+    [text_evidence seed=42] epoch 01 train_loss=1.0763 val_loss=1.0387 val_acc=0.511
+    [text_evidence seed=42] epoch 11 train_loss=0.8790 val_loss=0.8580 val_acc=0.614
+    [text_evidence seed=42] epoch 21 train_loss=0.8086 val_loss=0.8205 val_acc=0.636
+    [text_evidence seed=42] epoch 25 train_loss=0.7970 val_loss=0.8181 val_acc=0.648
+    [text_evidence seed=7] epoch 01 train_loss=1.0842 val_loss=1.0371 val_acc=0.557
+    [text_evidence seed=7] epoch 11 train_loss=0.6129 val_loss=1.0474 val_acc=0.648
+    [text_evidence seed=21] epoch 01 train_loss=1.0834 val_loss=1.0174 val_acc=0.523
+    [text_evidence seed=21] epoch 11 train_loss=0.6120 val_loss=0.9456 val_acc=0.636
+    [full_fusion seed=42] epoch 01 train_loss=1.0726 val_loss=1.0334 val_acc=0.534
+    [full_fusion seed=42] epoch 11 train_loss=0.8062 val_loss=0.9023 val_acc=0.523
+    [full_fusion seed=7] epoch 01 train_loss=1.0780 val_loss=1.0433 val_acc=0.545
+    [full_fusion seed=7] epoch 11 train_loss=0.6793 val_loss=0.8742 val_acc=0.614
+    [full_fusion seed=7] epoch 21 train_loss=0.5844 val_loss=0.8338 val_acc=0.705
+    [full_fusion seed=7] epoch 25 train_loss=0.5944 val_loss=0.8690 val_acc=0.670
+    [full_fusion seed=21] epoch 01 train_loss=1.0808 val_loss=1.0304 val_acc=0.511
+    [full_fusion seed=21] epoch 11 train_loss=0.6085 val_loss=1.0394 val_acc=0.682
+finished in 831s

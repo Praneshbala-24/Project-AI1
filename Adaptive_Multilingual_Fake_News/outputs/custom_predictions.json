@@ -1,0 +1,92 @@
+[
+  {
+    "case": "en_custom_matching",
+    "headline": "10 new bus services to start in Salem district",
+    "source": "Kaveri Chronicle (demo)",
+    "cutoff": "2026-12-30",
+    "language": "en",
+    "predicted": "Misleading",
+    "confidence": 0.716,
+    "calibrated": {
+      "Authentic": 0.14629645046041118,
+      "Misleading": 0.7156911711705924,
+      "Fabricated": 0.13801237836899644
+    },
+    "raw": {
+      "Authentic": 0.15298405832062167,
+      "Misleading": 0.7023577410941356,
+      "Fabricated": 0.1446582005852426
+    },
+    "evidence_status": "evidence available",
+    "evidence_vector": {
+      "support": 0.08626866340637207,
+      "contradiction": 0.8094144463539124,
+      "insufficient": 0.10431692749261856
+    },
+    "attention": {
+      "encoder (semantic)": 0.00035598943941295147,
+      "evidence": 0.6799989342689514,
+      "source credibility": 0.31964510679244995
+    }
+  },
+  {
+    "case": "en_custom_no_evidence",
+    "headline": "Local council plants trees along the riverfront",
+    "source": null,
+    "cutoff": "2026-12-30",
+    "language": "en",
+    "predicted": "Fabricated",
+    "confidence": 0.999,
+    "calibrated": {
+      "Authentic": 0.0008461917865719113,
+      "Misleading": 0.00010718283555116284,
+      "Fabricated": 0.9990466253778769
+    },
+    "raw": {
+      "Authentic": 0.001122568299597242,
+      "Misleading": 0.00015444112379100968,
+      "Fabricated": 0.9987229905766116
+    },
+    "evidence_status": "evidence available",
+    "evidence_vector": {
+      "support": 0.0,
+      "contradiction": 0.11035973578691483,
+      "insufficient": 0.8896402716636658
+    },
+    "attention": {
+      "encoder (semantic)": 9.40604877541773e-06,
+      "evidence": 0.9999905824661255,
+      "source credibility": 0.0
+    }
+  },
+  {
+    "case": "ta_custom_numeric_change",
+    "headline": "சேலம் மாவட்டத்தில் 100 புதிய பேருந்து சேவைகள் தொடக்கம்",
+    "source": "QuickBuzz Feed (demo)",
+    "cutoff": "2026-12-30",
+    "language": "ta",
+    "predicted": "Misleading",
+    "confidence": 0.561,
+    "calibrated": {
+      "Authentic": 0.032064360335875675,
+      "Misleading": 0.5613693306640902,
+      "Fabricated": 0.40656630900003404
+    },
+    "raw": {
+      "Authentic": 0.035627629166544876,
+      "Misleading": 0.556267876446051,
+      "Fabricated": 0.4081044943874041
+    },
+    "evidence_status": "evidence available",
+    "evidence_vector": {
+      "support": 0.07601124048233032,
+      "contradiction": 0.9239888191223145,
+      "insufficient": 0.0
+    },
+    "attention": {
+      "encoder (semantic)": 0.00030213891295716166,
+      "evidence": 0.1743263155221939,
+      "source credibility": 0.8253715634346008
+    }
+  }
+]

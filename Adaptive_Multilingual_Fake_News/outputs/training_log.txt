@@ -1,0 +1,30 @@
+train=418 val=88 test=90 vocab=107
+    [text_only seed=42] epoch 01 train_loss=1.1271 val_loss=1.1200 val_acc=0.318
+    [text_only seed=42] epoch 11 train_loss=0.8849 val_loss=1.0276 val_acc=0.386
+    [text_only seed=7] epoch 01 train_loss=1.1172 val_loss=1.1050 val_acc=0.375
+    [text_only seed=7] epoch 11 train_loss=0.7165 val_loss=1.1044 val_acc=0.477
+    [text_only seed=21] epoch 01 train_loss=1.1074 val_loss=1.0964 val_acc=0.386
+    [text_only seed=21] epoch 11 train_loss=0.8339 val_loss=1.2662 val_acc=0.352
+    [text_evidence seed=42] epoch 01 train_loss=1.0989 val_loss=1.0512 val_acc=0.534
+    [text_evidence seed=42] epoch 11 train_loss=0.8596 val_loss=0.8108 val_acc=0.670
+    [text_evidence seed=42] epoch 21 train_loss=0.7676 val_loss=0.7127 val_acc=0.750
+    [text_evidence seed=42] epoch 25 train_loss=0.7469 val_loss=0.6765 val_acc=0.739
+    [text_evidence seed=7] epoch 01 train_loss=1.0934 val_loss=1.0311 val_acc=0.568
+    [text_evidence seed=7] epoch 11 train_loss=0.8309 val_loss=0.7824 val_acc=0.705
+    [text_evidence seed=7] epoch 21 train_loss=0.6710 val_loss=0.7137 val_acc=0.750
+    [text_evidence seed=7] epoch 25 train_loss=0.5906 val_loss=0.6474 val_acc=0.784
+    [text_evidence seed=21] epoch 01 train_loss=1.1059 val_loss=1.0761 val_acc=0.330
+    [text_evidence seed=21] epoch 11 train_loss=0.8290 val_loss=0.7857 val_acc=0.670
+    [text_evidence seed=21] epoch 21 train_loss=0.7141 val_loss=0.6948 val_acc=0.761
+    [text_evidence seed=21] epoch 25 train_loss=0.6232 val_loss=0.6711 val_acc=0.795
+    [full_fusion seed=42] epoch 01 train_loss=1.0891 val_loss=1.0525 val_acc=0.534
+    [full_fusion seed=42] epoch 11 train_loss=0.7975 val_loss=0.8008 val_acc=0.682
+    [full_fusion seed=42] epoch 21 train_loss=0.6915 val_loss=0.7436 val_acc=0.682
+    [full_fusion seed=42] epoch 25 train_loss=0.6762 val_loss=0.7035 val_acc=0.773
+    [full_fusion seed=7] epoch 01 train_loss=1.0904 val_loss=1.0472 val_acc=0.545
+    [full_fusion seed=7] epoch 11 train_loss=0.7667 val_loss=0.7813 val_acc=0.705
+    [full_fusion seed=21] epoch 01 train_loss=1.0993 val_loss=1.0754 val_acc=0.330
+    [full_fusion seed=21] epoch 11 train_loss=0.7761 val_loss=0.8108 val_acc=0.659
+    [full_fusion seed=21] epoch 21 train_loss=0.6267 val_loss=0.7747 val_acc=0.750
+    [full_fusion seed=21] epoch 25 train_loss=0.6947 val_loss=0.6755 val_acc=0.807
+finished in 952s

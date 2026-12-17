@@ -1,0 +1,4 @@
+label,att_semantic,att_evidence,att_credibility
+Authentic,0.00082,0.81604666,0.18312
+Fabricated,0.0013833334,0.8880634,0.11054333
+Misleading,0.0014966667,0.74671334,0.2518
